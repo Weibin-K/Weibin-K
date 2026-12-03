@@ -40,11 +40,14 @@ Each project has its own page with the write-up, photos and videos in the portfo
 
 ## 📊 GitHub stats
 
-<img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Weibin-K&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Weibin-K&layout=compact&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Weibin-K&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Weibin-K&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
+</p>
 
 ## 🤝 Get in Touch
 - Open to collaborations and always keen to learn from others

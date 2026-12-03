@@ -6,7 +6,7 @@
 
 I'm an Electronics and Data Engineering student at the Singapore Institute of Technology (joint degree with TUM). I build hardware and software projects, from a muscle-signal sensor to a campus wayfinding app.
 
-**[🌐 View my full portfolio]** (interactive, with project pages, photos and demo videos)
+**[🌐 View my full portfolio](https://weibin-k.github.io/)** (interactive, with project pages, photos and demo videos)
 
 ---
 
@@ -38,15 +38,11 @@ Each project has its own page with the write-up, photos and videos in the portfo
 
 </details>
 
-<details>
-<summary><b>📊 GitHub stats (live)</b></summary>
-
-<br>
+## 📊 GitHub stats
 
 <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Weibin-K&show_icons=true&theme=tokyonight&hide_border=true" />
 <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Weibin-K&layout=compact&theme=tokyonight&hide_border=true" />
 
-</details>
 
 ---
 

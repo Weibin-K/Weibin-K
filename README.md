@@ -48,7 +48,8 @@ Each project has its own page with the write-up, photos and videos in the portfo
 
 ## 🤝 Get in Touch
 - Open to collaborations and always keen to learn from others
-- Email is available on my GitHub profile
+- Email: k_wb@yahoo.com
+- School academic and internship matters: 2400999@sit.singaporetech.edu.sg
 
 <p align="center">
   <a href="https://www.linkedin.com/in/weibin-kong/"><img src="https://raw.githubusercontent.com/Weibin-K/Weibin-K/main/socials/linkedin.png" height="40em" alt="Connect with Weibin Kong on LinkedIn" title="LinkedIn"/></a>

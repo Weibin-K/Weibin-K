@@ -50,5 +50,7 @@ Each project has its own page with the write-up, photos and videos in the portfo
 - Open to collaborations and always keen to learn from others
 - Email is available on my GitHub profile
 
-<a href="https://www.linkedin.com/in/weibin-kong/"><img src="https://raw.githubusercontent.com/Weibin-K/Weibin-K/main/socials/linkedin.png" height="40em" align="center" alt="Connect with Weibin Kong on LinkedIn" title="LinkedIn"/></a>
-<a href="https://twitter.com/k_weibin"><img src="https://raw.githubusercontent.com/Weibin-K/Weibin-K/main/socials/twitter.png" height="40em" align="center" alt="Follow Weibin Kong on Twitter" title="Twitter"/></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/weibin-kong/"><img src="https://raw.githubusercontent.com/Weibin-K/Weibin-K/main/socials/linkedin.png" height="40em" alt="Connect with Weibin Kong on LinkedIn" title="LinkedIn"/></a>
+  <a href="https://twitter.com/k_weibin"><img src="https://raw.githubusercontent.com/Weibin-K/Weibin-K/main/socials/twitter.png" height="40em" alt="Follow Weibin Kong on Twitter" title="Twitter"/></a>
+</p>

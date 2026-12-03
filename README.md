@@ -8,7 +8,9 @@ I'm an Electronics and Data Engineering student at the Singapore Institute of Te
 
 **[🌐 View my full portfolio](https://weibin-k.github.io/)** (interactive, with project pages, photos and demo videos)
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
+</p>
 
 <details>
 <summary><b>🛠️ Projects (click to expand)</b></summary>

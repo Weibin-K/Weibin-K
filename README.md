@@ -1,7 +1,7 @@
 # Hi, I'm Kong Weibin 👋
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F80ED&center=false&vCenter=true&width=700&lines=Electronics+and+Data+Engineering+%40+SIT+%2F+TUM;Building+sensors%2C+apps+and+data+pipelines;Learning+Python+one+project+at+a+time" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F80ED&center=false&vCenter=true&width=700&lines=Electronics+and+Data+Engineering+%40+SIT+%2F+TUM;Building+sensors%2C+apps+and+data+pipelines;Finding+the+story+hidden+in+the+data" alt="Typing animation" />
 </p>
 
 I'm an Electronics and Data Engineering student at the Singapore Institute of Technology (joint degree with TUM). I build hardware and software projects, from a muscle-signal sensor to a campus wayfinding app.
@@ -15,10 +15,9 @@ I'm an Electronics and Data Engineering student at the Singapore Institute of Te
 
 <br>
 
-- **EMG Music Selector**: an Arduino-based EMG sensing circuit with a custom PCB, sending muscle signals over Bluetooth to an Android app.
-- **SIT Campus Wayfinder (Smart Campus IoT)**: a simplified campus navigation app for students.
+- **EMG Music Selector**: an Arduino-based EMG sensing circuit with a custom PCB, sending muscle signals over Bluetooth to an Android app. [Live link](https://weibin-k.github.io/projects/emg-circuit.html)
+- **CineVault**: a movie review platform.
 - **Netflix App**: a streaming-style app project.
-- **World Mental Health Day Booths**: activity booths built for MOM's World Mental Health Day event.
 - **Makanabout Aviation Edition**: a joint community outreach event with SIT Integrates and SIT Aviation.
 
 Each project has its own page with the write-up, photos and videos in the portfolio above.

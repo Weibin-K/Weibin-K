@@ -1,4 +1,6 @@
-### Hi, I'm Kong Weibin 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=500&lines=Hi%2C+I%27m+Kong+Weibin+%F0%9F%91%8B" alt="Hi, I'm Kong Weibin 👋" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
@@ -10,7 +12,7 @@
 
 I'm an Electronics and Data Engineering student at the Singapore Institute of Technology (joint degree with TUM). I build hardware and software projects, from a muscle-signal sensor to a campus wayfinding app.
 
-**[🌐 View my full portfolio](https://weibin-k.github.io/)** (interactive, with project pages, photos and demo videos)
+👉 **[🌐 View my full portfolio](https://weibin-k.github.io/)** 👈 (interactive, with project pages, photos and demo videos)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
@@ -53,10 +55,6 @@ Each project has its own page with the write-up, photos and videos in the portfo
 <p align="center">
   <img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Weibin-K&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Weibin-K&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
 </p>
 
 ### 🤝 Get in Touch

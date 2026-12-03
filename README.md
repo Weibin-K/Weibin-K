@@ -40,8 +40,8 @@ Each project has its own page with the write-up, photos and videos in the portfo
 
 ## 📊 GitHub stats
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Weibin-K&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Weibin-K&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Weibin-K&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Weibin-K&layout=compact&theme=tokyonight&hide_border=true" />
 
 
 ---

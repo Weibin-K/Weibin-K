@@ -1,4 +1,8 @@
-# Hi, I'm Kong Weibin 👋
+### Hi, I'm Kong Weibin 👋
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
+</p>
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2F80ED&center=false&vCenter=true&width=700&lines=Electronics+and+Data+Engineering+%40+SIT+%2F+TUM;Building+sensors%2C+apps+and+data+pipelines;Finding+the+story+hidden+in+the+data" alt="Typing animation" />
@@ -40,7 +44,11 @@ Each project has its own page with the write-up, photos and videos in the portfo
 
 </details>
 
-## 📊 GitHub stats
+### 📊 GitHub stats
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
+</p>
 
 <p align="center">
   <img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Weibin-K&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -51,7 +59,11 @@ Each project has its own page with the write-up, photos and videos in the portfo
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
 </p>
 
-## 🤝 Get in Touch
+### 🤝 Get in Touch
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
+</p>
 - Open to collaborations and always keen to learn from others
 - Email: k_wb@yahoo.com
 - School academic and internship matters: 2400999@sit.singaporetech.edu.sg

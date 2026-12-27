@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="cats-rest.gif" width="760" alt="Four cats resting: two asleep, two sitting" />
+  <img src="cats-rest.gif" width="760" alt="Mochi the cat: wakes up, walks off and comes back to sit, licks its paws, then sleeps" />
 </p>
 
 <p align="center">

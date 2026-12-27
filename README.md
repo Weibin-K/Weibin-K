@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=500&lines=Hi%2C+I%27m+Kong+Weibin+%F0%9F%91%8B" alt="Hi, I'm Kong Weibin 👋" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=500&lines=Hi%2C+I%27m+Kong+Weibin+%F0%9F%91%8B;Based+in+Singapore+%F0%9F%93%8D;Open+to+work" alt="Hi, I'm Kong Weibin 👋. Based in Singapore. Open to work" />
 </p>
 
 <p align="center">

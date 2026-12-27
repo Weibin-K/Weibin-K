@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="cat-walk.gif" width="720" alt="A ginger cat walking across the page" />
+  <img src="mochi-walk.gif" width="760" alt="Mochi the cat walking across the page" />
 </p>
 
 <p align="center">

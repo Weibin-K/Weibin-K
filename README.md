@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="cat-walk.gif" width="720" alt="A ginger cat walking across the page" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F80ED,100:56CCF2&height=4&section=header" width="100%" alt="Divider" />
 </p>
 
